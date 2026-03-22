@@ -1,11 +1,10 @@
 import React, { useRef, useEffect, useState } from 'react';
 import Webcam from 'react-webcam';
-import * as PoseLib from '@mediapipe/pose';
-const { Pose, POSE_CONNECTIONS } = PoseLib;
-import * as CamLib from '@mediapipe/camera_utils';
-const { Camera } = CamLib;
-import * as DrawingUtils from '@mediapipe/drawing_utils';
-const { drawConnectors, drawLandmarks } = DrawingUtils;
+const Pose = window.Pose;
+const POSE_CONNECTIONS = window.POSE_CONNECTIONS;
+const Camera = window.Camera;
+const drawConnectors = window.drawConnectors;
+const drawLandmarks = window.drawLandmarks;
 
 function BoxingCoach() {
   const webcamRef = useRef(null);

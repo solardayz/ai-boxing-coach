@@ -1,11 +1,11 @@
 import React from 'react'
-import BoxingCoach from './BoxingCoach'
-import './App.css'
+import MoodTracker from './MoodTracker'
+import './index.css'
 
 function App() {
   return (
     <>
-      <BoxingCoach />
+      <MoodTracker />
     </>
   )
 }
